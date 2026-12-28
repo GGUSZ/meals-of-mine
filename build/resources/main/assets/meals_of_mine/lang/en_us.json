@@ -1,2 +1,9 @@
 {
+  "item.meals_of_mine.salt": "Salt",
+  "item.meals_of_mine.pepper": "Pepper",
+  "item.meals_of_mine.nether_spice": "Nether Spice",
+
+
+
+  "creativemodetab.meals_of_mine.meals_of_mine_items": "Meals Of Mine"
 }

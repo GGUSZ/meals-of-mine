@@ -103,4 +103,9 @@ publishMods {
 			version = libs.versions.fabric.api
 		}
 	}
+	fabricApi {
+		configureDataGeneration() {
+			client = true
+		}
+	}
 }

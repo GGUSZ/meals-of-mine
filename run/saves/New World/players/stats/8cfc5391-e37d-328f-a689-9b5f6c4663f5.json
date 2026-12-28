@@ -1,1 +1,27 @@
-{"stats":{"minecraft:custom":{"minecraft:jump":17,"minecraft:time_since_rest":15437,"minecraft:sprint_one_cm":3249,"minecraft:leave_game":1,"minecraft:play_time":15437,"minecraft:time_since_death":15437,"minecraft:walk_one_cm":376,"minecraft:total_world_time":15448,"minecraft:fly_one_cm":5077}},"DataVersion":3465}
+{
+  "stats": {
+    "minecraft:dropped": {
+      "meals_of_mine:pepper": 1,
+      "meals_of_mine:salt": 1,
+      "meals_of_mine:nether_spice": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 3249,
+      "minecraft:time_since_rest": 78509,
+      "minecraft:walk_one_cm": 2614,
+      "minecraft:total_world_time": 78520,
+      "minecraft:leave_game": 2,
+      "minecraft:fly_one_cm": 5077,
+      "minecraft:play_time": 78509,
+      "minecraft:jump": 19,
+      "minecraft:time_since_death": 78509,
+      "minecraft:drop": 3
+    },
+    "minecraft:picked_up": {
+      "meals_of_mine:salt": 1,
+      "meals_of_mine:nether_spice": 1,
+      "meals_of_mine:pepper": 1
+    }
+  },
+  "DataVersion": 5141
+}

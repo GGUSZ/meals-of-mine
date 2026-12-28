@@ -23,17 +23,5 @@
     },
     "done": true
   },
-  "gus_lib:recipes/misc/diamond": {
-    "criteria": {
-      "has_template_item": "2026-03-28 18:52:05 +0100"
-    },
-    "done": true
-  },
-  "gus_lib:recipes/decorations/template_block": {
-    "criteria": {
-      "has_template_item": "2026-03-28 18:52:05 +0100"
-    },
-    "done": true
-  },
-  "DataVersion": 3465
+  "DataVersion": 5141
 }
