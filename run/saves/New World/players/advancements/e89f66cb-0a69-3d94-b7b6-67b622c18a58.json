@@ -1,0 +1,201 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2025-12-28 01:17:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2025-12-28 01:17:27 +0100"
+    },
+    "done": false
+  },
+  "minecraft:recipes/building_blocks/copper_block": {
+    "criteria": {
+      "has_copper_ingot": "2026-03-20 01:12:07 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/decorations/carrot_block": {
+    "criteria": {
+      "has_carrot": "2026-03-20 01:11:29 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/tools/item.gus_lib.carrot_shovel_recipe": {
+    "criteria": {
+      "has_material": "2026-03-20 01:12:14 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/tools/item.gus_lib.gold_carrot_shovel_recipe": {
+    "criteria": {
+      "has_material": "2026-03-20 01:12:16 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/carrot_helmet": {
+    "criteria": {
+      "has_material": "2026-03-20 01:12:14 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/tools/item.gus_lib.carrot_pickaxe_recipe": {
+    "criteria": {
+      "has_material": "2026-03-20 01:12:14 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/brush": {
+    "criteria": {
+      "has_copper_ingot": "2026-03-20 01:12:07 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/decorations/gold_carrot_block": {
+    "criteria": {
+      "has_golden_carrot": "2026-03-20 01:11:30 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/item.gus_lib.carrot_sword_recipe": {
+    "criteria": {
+      "has_material": "2026-03-20 01:12:14 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/tools/item.gus_lib.gold_carrot_hoe_recipe": {
+    "criteria": {
+      "has_material": "2026-03-20 01:12:16 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/tools/item.gus_lib.gold_carrot_axe_recipe": {
+    "criteria": {
+      "has_material": "2026-03-20 01:12:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/arrow": {
+    "criteria": {
+      "has_feather": "2026-03-20 01:11:21 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/gold_carrot_chestplate": {
+    "criteria": {
+      "has_material": "2026-03-20 01:12:16 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/carrot_leggings": {
+    "criteria": {
+      "has_material": "2026-03-20 01:12:14 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/carrot_on_a_stick": {
+    "criteria": {
+      "has_carrot": "2026-03-20 01:11:29 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/tools/item.gus_lib.gold_carrot_pickaxe_recipe": {
+    "criteria": {
+      "has_material": "2026-03-20 01:12:16 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/gold_carrot_arrow": {
+    "criteria": {
+      "has_golden_carrot": "2026-03-20 01:11:30 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/gold_carrot_helmet": {
+    "criteria": {
+      "has_material": "2026-03-20 01:12:16 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/item.gus_lib.gold_carrot_sword_recipe": {
+    "criteria": {
+      "has_material": "2026-03-20 01:12:16 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/gold_carrot_boots": {
+    "criteria": {
+      "has_material": "2026-03-20 01:12:16 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/misc/gold_carrot_ingot": {
+    "criteria": {
+      "has_golden_carrot": "2026-03-20 01:11:30 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/lightning_rod": {
+    "criteria": {
+      "has_copper_ingot": "2026-03-20 01:12:07 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/tools/item.gus_lib.carrot_axe_recipe": {
+    "criteria": {
+      "has_material": "2026-03-20 01:12:14 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/gold_carrot_leggings": {
+    "criteria": {
+      "has_material": "2026-03-20 01:12:16 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/tools/item.gus_lib.carrot_hoe_recipe": {
+    "criteria": {
+      "has_material": "2026-03-20 01:12:14 +0100"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/balanced_diet": {
+    "criteria": {
+      "golden_carrot": "2026-03-20 01:11:45 +0100"
+    },
+    "done": false
+  },
+  "minecraft:husbandry/root": {
+    "criteria": {
+      "consumed_item": "2026-03-20 01:11:45 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/carrot_arrow": {
+    "criteria": {
+      "has_carrot": "2026-03-20 01:11:29 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/carrot_boots": {
+    "criteria": {
+      "has_material": "2026-03-20 01:12:14 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/misc/carrot_ingot": {
+    "criteria": {
+      "has_carrot": "2026-03-20 01:11:29 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/carrot_chestplate": {
+    "criteria": {
+      "has_material": "2026-03-20 01:12:14 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

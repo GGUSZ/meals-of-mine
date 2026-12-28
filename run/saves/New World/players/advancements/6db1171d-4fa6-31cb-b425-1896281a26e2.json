@@ -1,0 +1,51 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2025-07-09 14:57:47 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2025-07-09 14:57:48 +0200"
+    },
+    "done": false
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_something": "2025-08-15 09:14:26 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/dispenser": {
+    "criteria": {
+      "has_bow": "2026-03-19 23:25:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/ol_betsy": {
+    "criteria": {
+      "shot_crossbow": "2026-03-19 23:25:40 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/misc/template_item": {
+    "criteria": {
+      "has_template_block": "2026-04-10 21:33:26 +0200"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/misc/diamond": {
+    "criteria": {
+      "has_template_item": "2026-04-10 21:33:26 +0200"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/decorations/template_block": {
+    "criteria": {
+      "has_template_item": "2026-04-10 21:33:26 +0200"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

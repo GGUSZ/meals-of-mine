@@ -1,0 +1,183 @@
+{
+  "gus_crystals:recipes/combat/corrupt_helmet_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-12 11:12:48 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/golden_axe": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 11:12:37 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/golden_pickaxe": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 11:12:37 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_boots_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-12 11:12:48 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/building_blocks/corrupt_block": {
+    "criteria": {
+      "has_corrupt_ingot": "2026-01-12 11:12:48 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_nugget": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 11:12:37 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/golden_shovel": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 11:12:37 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_shovel_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-12 11:12:48 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/golden_apple": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 11:12:37 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_boots": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 11:12:37 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_helmet": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 11:12:37 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_leggings_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-12 11:12:48 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/misc/corrupt_multitool": {
+    "criteria": {
+      "has_corrupt_ingot": "2026-01-12 11:12:48 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_axe_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-12 11:12:48 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-01-12 11:12:37 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_sword": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 11:12:37 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/gold_block": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 11:12:37 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_chestplate": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 11:12:37 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/misc/corrupt_ingot_from_fragments": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-12 11:12:37 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_pickaxe_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-12 11:12:48 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2026-01-12 11:12:38 +0100"
+    },
+    "done": false
+  },
+  "minecraft:recipes/misc/netherite_ingot": {
+    "criteria": {
+      "has_netherite_scrap": "2026-01-12 11:12:37 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/misc/gems_to_galaxite": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-12 11:12:37 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/golden_hoe": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 11:12:37 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/building_blocks/corrupt_fragment_block": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-12 11:12:37 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_hoe_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-12 11:12:48 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_sword_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-12 11:12:48 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_chestplate_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-12 11:12:48 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/light_weighted_pressure_plate": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 11:12:37 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_leggings": {
+    "criteria": {
+      "has_gold_ingot": "2026-01-12 11:12:37 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

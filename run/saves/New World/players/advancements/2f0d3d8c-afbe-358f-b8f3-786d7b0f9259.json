@@ -1,0 +1,27 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2025-11-12 06:49:21 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2025-11-12 06:49:22 +0100"
+    },
+    "done": false
+  },
+  "gus_lib:recipes/misc/diamond": {
+    "criteria": {
+      "has_template_item": "2026-03-27 04:06:39 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/decorations/template_block": {
+    "criteria": {
+      "has_template_item": "2026-03-27 04:06:39 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

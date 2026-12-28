@@ -1,0 +1,21 @@
+{
+  "gus_crystals:recipes/misc/ruby": {
+    "criteria": {
+      "has_ruby_block": "2026-01-09 14:11:17 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-01-09 14:11:10 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2026-01-09 14:11:12 +0100"
+    },
+    "done": false
+  },
+  "DataVersion": 3465
+}

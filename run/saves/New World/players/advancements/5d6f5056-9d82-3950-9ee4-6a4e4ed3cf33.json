@@ -1,0 +1,87 @@
+{
+  "gus_lib:recipes/decorations/carrot_block": {
+    "criteria": {
+      "has_carrot": "2026-03-20 01:09:16 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/misc/golden_carrot": {
+    "criteria": {
+      "has_gold_carrot_block": "2026-03-20 01:09:09 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/decorations/gold_carrot_block": {
+    "criteria": {
+      "has_golden_carrot": "2026-03-20 01:09:15 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/arrow": {
+    "criteria": {
+      "has_feather": "2026-03-20 01:09:25 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/carrot_on_a_stick": {
+    "criteria": {
+      "has_carrot": "2026-03-20 01:09:16 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/gold_carrot_arrow": {
+    "criteria": {
+      "has_golden_carrot": "2026-03-20 01:09:15 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-03-20 01:09:04 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/misc/gold_carrot_ingot": {
+    "criteria": {
+      "has_golden_carrot": "2026-03-20 01:09:15 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2026-03-20 01:09:05 +0100"
+    },
+    "done": false
+  },
+  "minecraft:husbandry/balanced_diet": {
+    "criteria": {
+      "golden_carrot": "2026-03-20 01:09:19 +0100"
+    },
+    "done": false
+  },
+  "gus_lib:recipes/misc/carrot": {
+    "criteria": {
+      "has_carrot_block": "2026-03-20 01:09:09 +0100"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/root": {
+    "criteria": {
+      "consumed_item": "2026-03-20 01:09:19 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/carrot_arrow": {
+    "criteria": {
+      "has_carrot": "2026-03-20 01:09:16 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/misc/carrot_ingot": {
+    "criteria": {
+      "has_carrot": "2026-03-20 01:09:16 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

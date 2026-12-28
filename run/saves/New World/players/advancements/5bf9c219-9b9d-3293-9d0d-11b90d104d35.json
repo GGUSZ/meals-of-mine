@@ -1,0 +1,33 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2025-08-21 15:58:15 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2025-08-21 15:58:16 +0200"
+    },
+    "done": false
+  },
+  "minecraft:recipes/decorations/purple_stained_glass_pane": {
+    "criteria": {
+      "has_glass": "2025-08-21 15:58:19 +0200"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/misc/diamond": {
+    "criteria": {
+      "has_template_item": "2026-03-27 04:00:07 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/decorations/template_block": {
+    "criteria": {
+      "has_template_item": "2026-03-27 04:00:07 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

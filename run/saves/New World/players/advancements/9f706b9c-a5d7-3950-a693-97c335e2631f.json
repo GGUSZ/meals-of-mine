@@ -1,0 +1,45 @@
+{
+  "minecraft:recipes/building_blocks/jungle_planks": {
+    "criteria": {
+      "has_logs": "2025-12-22 19:29:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/charcoal": {
+    "criteria": {
+      "has_log": "2025-12-22 19:29:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2025-12-22 19:29:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2025-12-22 19:29:02 +0100"
+    },
+    "done": false
+  },
+  "gus_lib:recipes/misc/template_item": {
+    "criteria": {
+      "has_template_block": "2026-08-23 15:04:19 +0200"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/misc/diamond": {
+    "criteria": {
+      "has_template_item": "2026-08-23 15:04:19 +0200"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/decorations/template_block": {
+    "criteria": {
+      "has_template_item": "2026-08-23 15:04:19 +0200"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

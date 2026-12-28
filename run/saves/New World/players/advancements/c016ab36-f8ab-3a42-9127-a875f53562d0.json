@@ -1,0 +1,81 @@
+{
+  "gus_crystals:recipes/combat/emerald_chestplate": {
+    "criteria": {
+      "has_material": "2026-01-09 12:44:07 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/emerald": {
+    "criteria": {
+      "has_emerald_block": "2026-01-09 12:44:09 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.emerald_pickaxe_recipe": {
+    "criteria": {
+      "has_material": "2026-01-09 12:44:07 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.emerald_shovel_recipe": {
+    "criteria": {
+      "has_material": "2026-01-09 12:44:07 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-01-09 12:43:40 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/emerald_block": {
+    "criteria": {
+      "has_emerald": "2026-01-09 12:44:07 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/emerald_helmet": {
+    "criteria": {
+      "has_material": "2026-01-09 12:44:07 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.emerald_hoe_recipe": {
+    "criteria": {
+      "has_material": "2026-01-09 12:44:07 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/emerald_boots": {
+    "criteria": {
+      "has_material": "2026-01-09 12:44:07 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/item.gus_crystals.emerald_sword_recipe": {
+    "criteria": {
+      "has_material": "2026-01-09 12:44:07 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/emerald_leggings": {
+    "criteria": {
+      "has_material": "2026-01-09 12:44:07 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2026-01-09 12:43:41 +0100"
+    },
+    "done": false
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.emerald_axe_recipe": {
+    "criteria": {
+      "has_material": "2026-01-09 12:44:07 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

@@ -1,0 +1,33 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2025-12-28 03:37:20 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2025-12-28 03:37:21 +0100"
+    },
+    "done": false
+  },
+  "gus_lib:recipes/misc/golden_carrot": {
+    "criteria": {
+      "has_gold_carrot_block": "2026-03-19 23:49:39 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/dispenser": {
+    "criteria": {
+      "has_bow": "2026-03-19 23:48:15 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/misc/carrot": {
+    "criteria": {
+      "has_carrot_block": "2026-03-19 23:49:29 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

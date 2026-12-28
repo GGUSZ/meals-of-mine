@@ -1,0 +1,417 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2025-11-12 21:21:51 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2025-11-12 21:21:52 +0100"
+    },
+    "done": false
+  },
+  "minecraft:recipes/combat/iron_sword": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/iron_pickaxe": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/copper_block": {
+    "criteria": {
+      "has_copper_ingot": "2026-03-19 11:00:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/ladder": {
+    "criteria": {
+      "has_stick": "2026-03-19 11:00:51 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_leggings": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/shield": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/decorations/carrot_block": {
+    "criteria": {
+      "has_carrot": "2026-03-19 11:00:20 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/hopper": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/tools/item.gus_lib.carrot_shovel_recipe": {
+    "criteria": {
+      "has_material": "2026-03-19 11:00:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/iron_bars": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_planks": {
+    "criteria": {
+      "has_logs": "2026-03-19 11:03:19 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/tools/item.gus_lib.gold_carrot_shovel_recipe": {
+    "criteria": {
+      "has_material": "2026-03-19 11:00:35 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/carrot_helmet": {
+    "criteria": {
+      "has_material": "2026-03-19 11:00:16 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/tools/item.gus_lib.carrot_pickaxe_recipe": {
+    "criteria": {
+      "has_material": "2026-03-19 11:00:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/brush": {
+    "criteria": {
+      "has_copper_ingot": "2026-03-19 11:00:24 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/misc/golden_carrot": {
+    "criteria": {
+      "has_gold_carrot_block": "2026-03-19 11:02:38 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/decorations/gold_carrot_block": {
+    "criteria": {
+      "has_golden_carrot": "2026-03-19 11:00:21 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_boots": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/item.gus_lib.carrot_sword_recipe": {
+    "criteria": {
+      "has_material": "2026-03-19 11:00:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_chestplate": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/tools/item.gus_lib.gold_carrot_hoe_recipe": {
+    "criteria": {
+      "has_material": "2026-03-19 11:00:35 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/tools/item.gus_lib.gold_carrot_axe_recipe": {
+    "criteria": {
+      "has_material": "2026-03-19 11:00:35 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/lantern": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/campfire": {
+    "criteria": {
+      "has_stick": "2026-03-19 11:00:51 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_nugget": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_hoe": {
+    "criteria": {
+      "has_stick": "2026-03-19 11:00:51 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/bucket": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_helmet": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/minecart": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/charcoal": {
+    "criteria": {
+      "has_log": "2026-03-19 11:03:19 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/iron_hoe": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_pickaxe": {
+    "criteria": {
+      "has_stick": "2026-03-19 11:00:51 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/iron_shovel": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_axe": {
+    "criteria": {
+      "has_stick": "2026-03-19 11:00:51 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/gold_carrot_chestplate": {
+    "criteria": {
+      "has_material": "2026-03-19 11:00:35 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/carrot_leggings": {
+    "criteria": {
+      "has_material": "2026-03-19 11:00:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/carrot_on_a_stick": {
+    "criteria": {
+      "has_carrot": "2026-03-19 11:00:20 +0100"
+    },
+    "done": true
+  },
+  "minecraft:story/smelt_iron": {
+    "criteria": {
+      "iron": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/tools/item.gus_lib.gold_carrot_pickaxe_recipe": {
+    "criteria": {
+      "has_material": "2026-03-19 11:00:35 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/gold_carrot_helmet": {
+    "criteria": {
+      "has_material": "2026-03-19 11:00:35 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/item.gus_lib.gold_carrot_sword_recipe": {
+    "criteria": {
+      "has_material": "2026-03-19 11:00:35 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2026-03-19 11:01:31 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_shovel": {
+    "criteria": {
+      "has_stick": "2026-03-19 11:00:51 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/shears": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/gold_carrot_boots": {
+    "criteria": {
+      "has_material": "2026-03-19 11:00:35 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/golden_carrot": {
+    "criteria": {
+      "has_the_recipe": "2026-03-19 11:02:38 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/misc/gold_carrot_ingot": {
+    "criteria": {
+      "has_golden_carrot": "2026-03-19 11:00:21 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/iron_trapdoor": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_something": "2026-03-19 11:04:00 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/lightning_rod": {
+    "criteria": {
+      "has_copper_ingot": "2026-03-19 11:00:24 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/tools/item.gus_lib.carrot_axe_recipe": {
+    "criteria": {
+      "has_material": "2026-03-19 11:00:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chain": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/iron_block": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/red_dye_from_poppy": {
+    "criteria": {
+      "has_poppy": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_wood": {
+    "criteria": {
+      "has_log": "2026-03-19 11:03:19 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/wooden_sword": {
+    "criteria": {
+      "has_stick": "2026-03-19 11:00:51 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/iron_axe": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/crossbow": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/smithing_table": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/gold_carrot_leggings": {
+    "criteria": {
+      "has_material": "2026-03-19 11:00:35 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/tools/item.gus_lib.carrot_hoe_recipe": {
+    "criteria": {
+      "has_material": "2026-03-19 11:00:16 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/misc/carrot": {
+    "criteria": {
+      "has_carrot_block": "2026-03-19 11:02:32 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/carrot_boots": {
+    "criteria": {
+      "has_material": "2026-03-19 11:00:16 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/misc/carrot_ingot": {
+    "criteria": {
+      "has_carrot": "2026-03-19 11:00:20 +0100"
+    },
+    "done": true
+  },
+  "gus_lib:recipes/combat/carrot_chestplate": {
+    "criteria": {
+      "has_material": "2026-03-19 11:00:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/iron_door": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/heavy_weighted_pressure_plate": {
+    "criteria": {
+      "has_iron_ingot": "2026-03-19 11:04:01 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

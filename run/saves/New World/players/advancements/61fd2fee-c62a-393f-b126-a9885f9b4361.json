@@ -1,0 +1,171 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2025-10-25 13:13:43 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2025-10-25 13:13:45 +0200"
+    },
+    "done": false
+  },
+  "minecraft:recipes/decorations/ladder": {
+    "criteria": {
+      "has_stick": "2025-12-31 07:32:20 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.cosmic_hoe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 07:32:16 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/item.gus_crystals.corrupt_sword_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 07:29:25 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.corrupt_axe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 07:29:25 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.corrupt_hoe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 07:29:25 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/netherite_upgrade_smithing_template": {
+    "criteria": {
+      "has_netherite_upgrade_smithing_template": "2025-12-31 07:29:25 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/building_blocks/corrupt_block": {
+    "criteria": {
+      "has_corrupt_ingot": "2025-12-31 07:29:25 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/campfire": {
+    "criteria": {
+      "has_stick": "2025-12-31 07:32:20 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_hoe": {
+    "criteria": {
+      "has_stick": "2025-12-31 07:32:20 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_shovel_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2025-12-31 07:29:25 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_pickaxe": {
+    "criteria": {
+      "has_stick": "2025-12-31 07:32:20 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_axe": {
+    "criteria": {
+      "has_stick": "2025-12-31 07:32:20 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.cosmic_axe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 07:32:16 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/building_blocks/galaxite_block": {
+    "criteria": {
+      "has_galaxite": "2025-12-31 07:32:16 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.cosmic_pickaxe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 07:32:16 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_axe_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2025-12-31 07:29:25 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2025-12-31 07:29:25 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_shovel": {
+    "criteria": {
+      "has_stick": "2025-12-31 07:32:20 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/wooden_sword": {
+    "criteria": {
+      "has_stick": "2025-12-31 07:32:20 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_pickaxe_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2025-12-31 07:29:25 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.cosmic_shovel_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 07:32:16 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_hoe_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2025-12-31 07:29:25 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.corrupt_pickaxe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 07:29:25 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_sword_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2025-12-31 07:29:25 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.corrupt_shovel_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 07:29:25 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/item.gus_crystals.cosmic_sword_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 07:32:16 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

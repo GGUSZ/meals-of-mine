@@ -1,0 +1,99 @@
+{
+  "gus_crystals:recipes/combat/corrupt_helmet_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-07 06:12:19 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_boots_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-07 06:12:19 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/netherite_upgrade_smithing_template": {
+    "criteria": {
+      "has_netherite_upgrade_smithing_template": "2026-01-07 06:12:32 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/building_blocks/corrupt_block": {
+    "criteria": {
+      "has_corrupt_ingot": "2026-01-07 06:12:19 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_shovel_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-07 06:12:19 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_leggings_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-07 06:12:19 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/misc/corrupt_multitool": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-07 06:12:19 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_axe_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-07 06:12:19 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-01-07 05:36:00 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2026-01-07 06:13:03 +0100"
+    },
+    "done": true
+  },
+  "minecraft:story/shiny_gear": {
+    "criteria": {
+      "diamond_leggings": "2026-01-07 06:12:31 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_pickaxe_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-07 06:12:19 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2026-01-07 05:36:01 +0100"
+    },
+    "done": false
+  },
+  "gus_crystals:recipes/combat/corrupt_hoe_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-07 06:12:19 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_sword_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-07 06:12:19 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_chestplate_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-07 06:12:19 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

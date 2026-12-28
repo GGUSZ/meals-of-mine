@@ -1,0 +1,44 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "EUPL-1.2"
+issueTrackerURL = "https://github.com/ggusz/meals-of-mine/issues"
+
+[[mods]]
+modId = "meals_of_mine"
+version = "0.1.0+fabric-26.4.1"
+displayName = "Meals Of Mine"
+description = '''A Cooking expansion to fit into progression'''
+authors = "GGUSZ"
+displayURL = "https://modrinth.com/mod/meals-of-mine"
+logoFile = "assets/meals_of_mine/icon.png"
+
+[properties]
+"connector:placeholder" = true
+
+[[dependencies."meals_of_mine"]]
+modId = "connector"
+type = "required"
+versionRange = "*"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies."meals_of_mine"]]
+modId = "neoforge"
+type = "required"
+versionRange = "*"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies."meals_of_mine"]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.4.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies."meals_of_mine"]]
+modId = "fabric_api"
+type = "required"
+versionRange = "[0.170.0+26.4.1,)"
+ordering = "NONE"
+side = "BOTH"

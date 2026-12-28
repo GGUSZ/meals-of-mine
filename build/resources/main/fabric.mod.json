@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "meals_of_mine",
+	"version": "0.1.0+fabric-26.4.1",
+	"name": "Meals Of Mine",
+	"description": "A Cooking expansion to fit into progression",
+	"authors": [
+		"GGUSZ"
+	],
+	"contributors": [
+		""
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/meals-of-mine",
+		"issues": "https://github.com/ggusz/meals-of-mine/issues",
+		"sources": "https://github.com/ggusz/meals-of-mine"
+	},
+	"license": "EUPL-1.2",
+	"icon": "assets/meals_of_mine/icon.png",
+	"mixins": [
+		"meals_of_mine.mixins.json"
+	],
+	"depends": {
+		"minecraft": ">=26.4.1",
+		"fabricloader": ">=0.20.1",
+		"fabric-api": ">=0.170.0+26.4.1"
+	},
+	"suggests": {
+	},
+	"entrypoints": {
+		"main": [
+			"io.github.ggusz.mealsofmine.MealsOfMine"
+		],
+		"client": [
+		]
+	}
+}

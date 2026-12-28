@@ -1,0 +1,519 @@
+{
+  "minecraft:recipes/decorations/ladder": {
+    "criteria": {
+      "has_stick": "2025-12-31 06:48:09 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/emerald_from_smelting_emerald_ore": {
+    "criteria": {
+      "has_emerald_ore": "2025-12-31 06:55:20 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/emerald": {
+    "criteria": {
+      "has_emerald_block": "2025-12-31 06:55:09 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/diamond_leggings": {
+    "criteria": {
+      "has_diamond": "2025-12-31 06:52:31 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/netherite_block": {
+    "criteria": {
+      "has_netherite_ingot": "2025-12-31 06:53:17 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/misc/ruby": {
+    "criteria": {
+      "has_ruby_block": "2025-12-31 06:54:30 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.cosmic_hoe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:48:04 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/emerald_from_blasting_emerald_ore": {
+    "criteria": {
+      "has_emerald_ore": "2025-12-31 06:55:20 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/diamond_from_smelting_deepslate_diamond_ore": {
+    "criteria": {
+      "has_deepslate_diamond_ore": "2025-12-31 06:55:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/netherite_boots_smithing": {
+    "criteria": {
+      "has_netherite_ingot": "2025-12-31 06:53:17 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/netherite_shovel_smithing": {
+    "criteria": {
+      "has_netherite_ingot": "2025-12-31 06:53:17 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/netherite_chestplate_smithing": {
+    "criteria": {
+      "has_netherite_ingot": "2025-12-31 06:53:17 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/item.gus_crystals.corrupt_sword_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:47:54 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.emerald_pickaxe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:49:04 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.corrupt_axe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:47:54 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.ruby_pickaxe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:47:53 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.corrupt_hoe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:47:54 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/netherite_sword_smithing": {
+    "criteria": {
+      "has_netherite_ingot": "2025-12-31 06:53:17 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.sapphire_axe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:47:59 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/diamond": {
+    "criteria": {
+      "has_diamond_block": "2025-12-31 06:55:06 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/building_blocks/corrupt_block": {
+    "criteria": {
+      "has_corrupt_ingot": "2025-12-31 06:47:54 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/campfire": {
+    "criteria": {
+      "has_stick": "2025-12-31 06:48:09 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/netherite_scrap_from_blasting": {
+    "criteria": {
+      "has_ancient_debris": "2025-12-31 06:53:40 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/diamond_sword": {
+    "criteria": {
+      "has_diamond": "2025-12-31 06:52:31 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/building_blocks/sapphire_block": {
+    "criteria": {
+      "has_sapphire": "2025-12-31 06:47:59 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/jukebox": {
+    "criteria": {
+      "has_diamond": "2025-12-31 06:52:31 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.emerald_shovel_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:49:04 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_hoe": {
+    "criteria": {
+      "has_stick": "2025-12-31 06:48:09 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/building_blocks/ruby_block": {
+    "criteria": {
+      "has_ruby": "2025-12-31 06:47:53 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/diamond_chestplate": {
+    "criteria": {
+      "has_diamond": "2025-12-31 06:52:31 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_pickaxe": {
+    "criteria": {
+      "has_stick": "2025-12-31 06:48:09 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.sapphire_shovel_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:47:59 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/diamond_from_smelting_diamond_ore": {
+    "criteria": {
+      "has_diamond_ore": "2025-12-31 06:55:16 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.ruby_hoe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:47:53 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/diamond_helmet": {
+    "criteria": {
+      "has_diamond": "2025-12-31 06:52:31 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_axe": {
+    "criteria": {
+      "has_stick": "2025-12-31 06:48:09 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.ruby_axe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:47:53 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/netherite_leggings_smithing": {
+    "criteria": {
+      "has_netherite_ingot": "2025-12-31 06:53:17 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.cosmic_axe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:48:04 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/netherite_axe_smithing": {
+    "criteria": {
+      "has_netherite_ingot": "2025-12-31 06:53:17 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/building_blocks/galaxite_block": {
+    "criteria": {
+      "has_galaxite": "2025-12-31 06:48:04 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/netherite_ingot_from_netherite_block": {
+    "criteria": {
+      "has_netherite_block": "2025-12-31 06:47:42 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.cosmic_pickaxe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:48:04 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.sapphire_pickaxe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:47:59 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2025-12-31 06:47:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2025-12-31 06:49:01 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_shovel": {
+    "criteria": {
+      "has_stick": "2025-12-31 06:48:09 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/netherite_hoe_smithing": {
+    "criteria": {
+      "has_netherite_ingot": "2025-12-31 06:53:17 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/emerald_block": {
+    "criteria": {
+      "has_emerald": "2025-12-31 06:49:04 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.ruby_shovel_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:47:53 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/misc/sapphire": {
+    "criteria": {
+      "has_sapphire_block": "2025-12-31 06:54:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/diamond_pickaxe": {
+    "criteria": {
+      "has_diamond": "2025-12-31 06:52:31 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/netherite_scrap": {
+    "criteria": {
+      "has_ancient_debris": "2025-12-31 06:53:40 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/diamond_from_blasting_diamond_ore": {
+    "criteria": {
+      "has_diamond_ore": "2025-12-31 06:55:16 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.emerald_hoe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:49:04 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/item.gus_crystals.emerald_sword_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:49:04 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.sapphire_hoe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:47:59 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/wooden_sword": {
+    "criteria": {
+      "has_stick": "2025-12-31 06:48:09 +0100"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/obtain_netherite_hoe": {
+    "criteria": {
+      "netherite_hoe": "2025-12-31 06:51:44 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/misc/galaxite": {
+    "criteria": {
+      "has_galaxite_block": "2025-12-31 06:54:32 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2025-12-31 06:47:43 +0100"
+    },
+    "done": false
+  },
+  "minecraft:recipes/misc/netherite_ingot": {
+    "criteria": {
+      "has_netherite_scrap": "2025-12-31 06:53:48 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/diamond_block": {
+    "criteria": {
+      "has_diamond": "2025-12-31 06:52:31 +0100"
+    },
+    "done": true
+  },
+  "minecraft:nether/obtain_ancient_debris": {
+    "criteria": {
+      "ancient_debris": "2025-12-31 06:53:40 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.emerald_axe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:49:04 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.cosmic_shovel_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:48:04 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/netherite_pickaxe_smithing": {
+    "criteria": {
+      "has_netherite_ingot": "2025-12-31 06:53:17 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/building_blocks/corrupt_fragment_block": {
+    "criteria": {
+      "has_corrupt_fragment": "2025-12-31 06:47:54 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/emerald_from_smelting_deepslate_emerald_ore": {
+    "criteria": {
+      "has_deepslate_emerald_ore": "2025-12-31 06:55:19 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/item.gus_crystals.ruby_sword_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:47:53 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/item.gus_crystals.sapphire_sword_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:47:59 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/diamond_hoe": {
+    "criteria": {
+      "has_diamond": "2025-12-31 06:52:31 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/diamond_shovel": {
+    "criteria": {
+      "has_diamond": "2025-12-31 06:52:31 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.corrupt_pickaxe_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:47:54 +0100"
+    },
+    "done": true
+  },
+  "minecraft:story/mine_diamond": {
+    "criteria": {
+      "diamond": "2025-12-31 06:52:31 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.corrupt_shovel_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:47:54 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/diamond_axe": {
+    "criteria": {
+      "has_diamond": "2025-12-31 06:52:31 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/emerald_from_blasting_deepslate_emerald_ore": {
+    "criteria": {
+      "has_deepslate_emerald_ore": "2025-12-31 06:55:19 +0100"
+    },
+    "done": true
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2025-12-31 06:48:12 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/lodestone": {
+    "criteria": {
+      "has_netherite_ingot": "2025-12-31 06:53:17 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/misc/corrupt_fragment": {
+    "criteria": {
+      "has_corrupt_fragment_block": "2025-12-31 06:48:29 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/item.gus_crystals.cosmic_sword_recipe": {
+    "criteria": {
+      "has_material": "2025-12-31 06:48:04 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/misc/corrupt_ingot": {
+    "criteria": {
+      "has_corrupt_block": "2025-12-31 06:50:36 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/diamond_from_blasting_deepslate_diamond_ore": {
+    "criteria": {
+      "has_deepslate_diamond_ore": "2025-12-31 06:55:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/netherite_helmet_smithing": {
+    "criteria": {
+      "has_netherite_ingot": "2025-12-31 06:53:17 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/diamond_boots": {
+    "criteria": {
+      "has_diamond": "2025-12-31 06:52:31 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

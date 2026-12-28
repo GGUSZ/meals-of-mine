@@ -1,0 +1,87 @@
+{
+  "gus_crystals:recipes/tools/item.gus_crystals.cosmic_hoe_recipe": {
+    "criteria": {
+      "has_material": "2026-01-10 07:15:32 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/cosmic_helmet": {
+    "criteria": {
+      "has_material": "2026-01-10 07:15:32 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/misc/cosmic_fist": {
+    "criteria": {
+      "has_galaxite": "2026-01-10 07:15:32 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.cosmic_axe_recipe": {
+    "criteria": {
+      "has_material": "2026-01-10 07:15:32 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/building_blocks/galaxite_block": {
+    "criteria": {
+      "has_galaxite": "2026-01-10 07:15:32 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/cosmic_boots": {
+    "criteria": {
+      "has_material": "2026-01-10 07:15:32 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.cosmic_pickaxe_recipe": {
+    "criteria": {
+      "has_material": "2026-01-10 07:15:32 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-01-10 07:15:32 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/misc/galaxite": {
+    "criteria": {
+      "has_galaxite_block": "2026-01-10 07:15:32 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/cosmic_leggings": {
+    "criteria": {
+      "has_material": "2026-01-10 07:15:32 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2026-01-10 07:15:43 +0100"
+    },
+    "done": false
+  },
+  "gus_crystals:recipes/combat/cosmic_chestplate": {
+    "criteria": {
+      "has_material": "2026-01-10 07:15:32 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.cosmic_shovel_recipe": {
+    "criteria": {
+      "has_material": "2026-01-10 07:15:32 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/item.gus_crystals.cosmic_sword_recipe": {
+    "criteria": {
+      "has_material": "2026-01-10 07:15:32 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

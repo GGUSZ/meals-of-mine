@@ -1,0 +1,483 @@
+{
+  "minecraft:recipes/decorations/blast_furnace": {
+    "criteria": {
+      "has_smooth_stone": "2026-01-03 07:26:12 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_button": {
+    "criteria": {
+      "has_planks": "2026-01-03 07:25:40 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dark_oak_planks": {
+    "criteria": {
+      "has_log": "2026-01-03 07:32:39 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_stairs": {
+    "criteria": {
+      "has_sandstone": "2026-01-03 07:26:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_slab": {
+    "criteria": {
+      "has_sandstone": "2026-01-03 07:26:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_planks": {
+    "criteria": {
+      "has_logs": "2026-01-03 07:26:51 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/red_carpet": {
+    "criteria": {
+      "has_red_wool": "2026-01-03 07:25:45 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/misc/ruby": {
+    "criteria": {
+      "has_ruby_block": "2026-01-03 07:24:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/stone_brick_wall": {
+    "criteria": {
+      "has_stone_bricks": "2026-01-03 07:25:34 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.cosmic_hoe_recipe": {
+    "criteria": {
+      "has_material": "2026-01-03 07:47:09 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/red_banner": {
+    "criteria": {
+      "has_red_wool": "2026-01-03 07:25:45 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-01-03 07:25:40 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.ruby_pickaxe_recipe": {
+    "criteria": {
+      "has_material": "2026-01-03 07:37:50 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.sapphire_axe_recipe": {
+    "criteria": {
+      "has_material": "2026-01-03 07:38:53 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/building_blocks/corrupt_block": {
+    "criteria": {
+      "has_corrupt_ingot": "2026-01-03 07:46:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-01-03 07:26:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_brick_slab_from_stone_bricks_stonecutting": {
+    "criteria": {
+      "has_stone_bricks": "2026-01-03 07:25:34 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/building_blocks/sapphire_block": {
+    "criteria": {
+      "has_sapphire": "2026-01-03 07:38:53 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cracked_stone_bricks": {
+    "criteria": {
+      "has_stone_bricks": "2026-01-03 07:25:34 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/building_blocks/ruby_block": {
+    "criteria": {
+      "has_ruby": "2026-01-03 07:37:50 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_brick_stairs_from_stone_bricks_stonecutting": {
+    "criteria": {
+      "has_stone_bricks": "2026-01-03 07:25:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_sandstone_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-01-03 07:26:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_sandstone": {
+    "criteria": {
+      "has_sandstone": "2026-01-03 07:26:34 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_shovel_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-03 07:46:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/charcoal": {
+    "criteria": {
+      "has_log": "2026-01-03 07:26:51 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_brick_slab": {
+    "criteria": {
+      "has_stone_bricks": "2026-01-03 07:25:34 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.sapphire_shovel_recipe": {
+    "criteria": {
+      "has_material": "2026-01-03 07:38:53 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dark_oak_wood": {
+    "criteria": {
+      "has_log": "2026-01-03 07:32:39 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.ruby_hoe_recipe": {
+    "criteria": {
+      "has_material": "2026-01-03 07:37:50 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/sandstone_wall_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-01-03 07:26:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_brick_stairs": {
+    "criteria": {
+      "has_stone_bricks": "2026-01-03 07:25:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/spruce_sign": {
+    "criteria": {
+      "has_planks": "2026-01-03 07:25:40 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.ruby_axe_recipe": {
+    "criteria": {
+      "has_material": "2026-01-03 07:37:50 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_stone_bricks_from_stone_bricks_stonecutting": {
+    "criteria": {
+      "has_stone_bricks": "2026-01-03 07:25:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/painting": {
+    "criteria": {
+      "has_wool": "2026-01-03 07:25:45 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.cosmic_axe_recipe": {
+    "criteria": {
+      "has_material": "2026-01-03 07:47:09 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone_slab_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-01-03 07:26:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone": {
+    "criteria": {
+      "has_sandstone": "2026-01-03 07:26:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_slab_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-01-03 07:26:34 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/building_blocks/galaxite_block": {
+    "criteria": {
+      "has_galaxite": "2026-01-03 07:47:09 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/composter": {
+    "criteria": {
+      "has_wood_slab": "2026-01-03 07:45:30 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/glow_item_frame": {
+    "criteria": {
+      "has_item_frame": "2026-01-03 07:36:56 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/misc/corrupt_multitool": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-03 07:46:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-01-03 07:25:40 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.cosmic_pickaxe_recipe": {
+    "criteria": {
+      "has_material": "2026-01-03 07:47:09 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_axe_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-03 07:46:42 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.sapphire_pickaxe_recipe": {
+    "criteria": {
+      "has_material": "2026-01-03 07:38:53 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_door": {
+    "criteria": {
+      "has_planks": "2026-01-03 07:25:40 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_stone_bricks": {
+    "criteria": {
+      "has_tag": "2026-01-03 07:25:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-01-03 07:25:40 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-01-03 07:23:52 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2026-01-03 07:40:14 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/stick": {
+    "criteria": {
+      "has_planks": "2026-01-03 07:25:40 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.ruby_shovel_recipe": {
+    "criteria": {
+      "has_material": "2026-01-03 07:37:50 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/misc/sapphire": {
+    "criteria": {
+      "has_sapphire_block": "2026-01-03 07:24:27 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.sapphire_hoe_recipe": {
+    "criteria": {
+      "has_material": "2026-01-03 07:38:53 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_wood": {
+    "criteria": {
+      "has_log": "2026-01-03 07:26:51 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/misc/galaxite": {
+    "criteria": {
+      "has_galaxite_block": "2026-01-03 07:25:17 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_pickaxe_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-03 07:46:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_stairs_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-01-03 07:26:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2026-01-03 07:23:54 +0100"
+    },
+    "done": false
+  },
+  "minecraft:recipes/decorations/barrel": {
+    "criteria": {
+      "has_planks": "2026-01-03 07:25:40 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/sandstone_wall": {
+    "criteria": {
+      "has_sandstone": "2026-01-03 07:26:34 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/misc/gems_to_galaxite": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-03 07:46:42 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/tools/item.gus_crystals.cosmic_shovel_recipe": {
+    "criteria": {
+      "has_material": "2026-01-03 07:47:09 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/building_blocks/corrupt_fragment_block": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-03 07:46:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_stone_slab": {
+    "criteria": {
+      "has_smooth_stone": "2026-01-03 07:26:12 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_hoe_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-03 07:46:42 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/item.gus_crystals.ruby_sword_recipe": {
+    "criteria": {
+      "has_material": "2026-01-03 07:37:50 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/item.gus_crystals.sapphire_sword_recipe": {
+    "criteria": {
+      "has_material": "2026-01-03 07:38:53 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/spruce_fence": {
+    "criteria": {
+      "has_planks": "2026-01-03 07:25:40 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_stairs": {
+    "criteria": {
+      "has_planks": "2026-01-03 07:25:40 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_stone_slab_from_smooth_stone_stonecutting": {
+    "criteria": {
+      "has_smooth_stone": "2026-01-03 07:26:12 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/corrupt_sword_upgrade": {
+    "criteria": {
+      "has_corrupt_fragment": "2026-01-03 07:46:42 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/stone_brick_wall_from_stone_bricks_stonecutting": {
+    "criteria": {
+      "has_stone_bricks": "2026-01-03 07:25:34 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_slab": {
+    "criteria": {
+      "has_planks": "2026-01-03 07:25:40 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/misc/corrupt_fragment": {
+    "criteria": {
+      "has_corrupt_fragment_block": "2026-01-03 07:24:31 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/combat/item.gus_crystals.cosmic_sword_recipe": {
+    "criteria": {
+      "has_material": "2026-01-03 07:47:09 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/red_bed": {
+    "criteria": {
+      "has_red_wool": "2026-01-03 07:25:45 +0100"
+    },
+    "done": true
+  },
+  "gus_crystals:recipes/misc/corrupt_ingot": {
+    "criteria": {
+      "has_corrupt_block": "2026-01-03 07:24:30 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}
