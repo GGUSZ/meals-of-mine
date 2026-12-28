@@ -31,6 +31,9 @@
 		"main": [
 			"io.github.ggusz.mealsofmine.MealsOfMine"
 		],
+		"fabric-datagen": [
+			"io.github.ggusz.mealsofmine.MealsOfMineDataGenerator"
+		],
 		"client": [
 		]
 	}
