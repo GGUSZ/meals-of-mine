@@ -1,5 +1,6 @@
 package io.github.ggusz.mealsofmine;
 
+import io.github.ggusz.mealsofmine.block.ModBlocks;
 import io.github.ggusz.mealsofmine.creativemodetab.ModCreativeModeTabs;
 import io.github.ggusz.mealsofmine.item.ModItems;
 import net.fabricmc.api.ModInitializer;
@@ -14,6 +15,7 @@ public class MealsOfMine implements ModInitializer {
 	public void onInitialize() {
 		ModCreativeModeTabs.RegisterModCreativeModeTabs();
 		ModItems.RegisterModItems();
+		ModBlocks.RegisterModBlocks();
 		LOGGER.info("GGUSZ's [meals_of_mine] is cooking up a fine stew...");
 	}
 }

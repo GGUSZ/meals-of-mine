@@ -1,7 +1,20 @@
 {
+  "item.meals_of_mine.rocksalt": "Rocksalt",
   "item.meals_of_mine.salt": "Salt",
   "item.meals_of_mine.pepper": "Pepper",
   "item.meals_of_mine.nether_spice": "Nether Spice",
+
+
+  "block.meals_of_mine.rocksalt_block": "Block of Rocksalt",
+  "block.meals_of_mine.rocksalt_bricks": "Rocksalt Bricks",
+  "block.meals_of_mine.rocksalt_ore": "Rocksalt Ore",
+  "block.meals_of_mine.chiseled_rocksalt": "Chiseled Rocksalt",
+
+
+
+  "lore.meals_of_mine.salt": "The most basic of seasonings",
+  "lore.meals_of_mine.pepper": "Adds a little spice to the mix",
+  "lore.meals_of_mine.nether_spice": "The Nethers finest",
 
 
 

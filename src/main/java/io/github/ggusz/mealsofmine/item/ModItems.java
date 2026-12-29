@@ -14,6 +14,8 @@ import java.util.function.Function;
 
 public class ModItems {
 
+    public static final Item ROCKSALT = registerItem("rocksalt", Item::new);
+
     public static final Item SALT = registerItem("salt", Item::new);
     public static final Item PEPPER = registerItem("pepper", Item::new);
     public static final Item NETHER_SPICE = registerItem("nether_spice", Item::new);
