@@ -11,17 +11,41 @@
     },
     "done": false
   },
-  "gus_lib:recipes/misc/diamond": {
+  "minecraft:recipes/building_blocks/hay_block": {
     "criteria": {
-      "has_template_item": "2026-03-28 00:44:53 +0100"
+      "has_wheat": "2027-01-02 13:59:12 +0100"
     },
     "done": true
   },
-  "gus_lib:recipes/decorations/template_block": {
+  "minecraft:recipes/food/beetroot_soup": {
     "criteria": {
-      "has_template_item": "2026-03-28 00:44:53 +0100"
+      "has_beetroot": "2027-01-02 13:59:12 +0100"
     },
     "done": true
   },
-  "DataVersion": 3465
+  "minecraft:recipes/food/bread": {
+    "criteria": {
+      "has_wheat": "2027-01-02 13:59:12 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/pumpkin_pie": {
+    "criteria": {
+      "has_pumpkin": "2027-01-02 13:59:12 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/pumpkin_seeds": {
+    "criteria": {
+      "has_pumpkin": "2027-01-02 13:59:12 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/red_dye_from_beetroot": {
+    "criteria": {
+      "has_beetroot": "2027-01-02 13:59:12 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 5141
 }

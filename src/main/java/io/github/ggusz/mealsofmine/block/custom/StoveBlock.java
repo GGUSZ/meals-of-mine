@@ -31,12 +31,16 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import org.jspecify.annotations.Nullable;
 
+import java.util.List;
+
 public class StoveBlock extends BaseEntityBlock {
 
     public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
 
     public static final BooleanProperty HAS_POT = BooleanProperty.create("has_pot");
-//    public static final IntegerProperty COOK_TIME = IntegerProperty.create("cook_time", 0, 200);
+    public static final IntegerProperty ITEMS_INSIDE = IntegerProperty.create("items_inside", 0, 3);
+
+    public static final IntegerProperty COOK_TIME = IntegerProperty.create("cook_time", 0, 200);
 
 
     public StoveBlock(Properties properties) {
@@ -56,26 +60,27 @@ public class StoveBlock extends BaseEntityBlock {
 
         if(state.getValue(HAS_POT)) {
             if(level.getBlockEntity(pos) instanceof StoveBlockEntity stoveBlockEntity) {
-                boolean isStoveEmpty = stoveBlockEntity.isEmpty();
+                boolean stoveHasSpace = state.getValue(ITEMS_INSIDE) < 3;
 
                 // Give Stove item
-                if(isStoveEmpty && isValidItem(itemStack)) {
-                    stoveBlockEntity.setTheItem(itemStack);
+                if(stoveHasSpace && isValidItem(itemStack)) {
+                    stoveBlockEntity.setTheItem(itemStack.copyWithCount(1), state.getValue(ITEMS_INSIDE));
+                    level.setBlockAndUpdate(pos, state.setValue(ITEMS_INSIDE, state.getValue(ITEMS_INSIDE) + 1));
                     itemStack.shrink(1);
                     level.playLocalSound(pos, SoundEvents.DECORATED_POT_SHATTER, SoundSource.BLOCKS, 0.25f, 1f, false);
                     level.playLocalSound(pos, SoundEvents.DECORATED_POT_INSERT, SoundSource.BLOCKS, 1f, 0.5f, false);
                     level.playLocalSound(pos, SoundEvents.BUBBLE_COLUMN_BUBBLE_POP, SoundSource.BLOCKS, 0.5f, 1f, false);
                 }
                 // Take item from Stove
-                else if (!isStoveEmpty) {
-                    ItemStack stack = stoveBlockEntity.getTheItem();
-                    stoveBlockEntity.clearContent();
+                else if (!stoveHasSpace) {
+                    List<ItemStack> stackList = stoveBlockEntity.getAllItems();
 
-                    if (!player.getInventory().add(stack)) {
+                    for(ItemStack stack : stackList) {
                         player.drop(stack, false, Prediction.PREDICTED);
-                        level.playLocalSound(pos, SoundEvents.ITEM_PICKUP, SoundSource.BLOCKS, 1f, 1f, false);
-                        level.playLocalSound(pos, SoundEvents.EXPERIENCE_ORB_PICKUP, SoundSource.BLOCKS, 0.5f, 0.5f, false);
                     }
+                    stoveBlockEntity.clearContent();
+                    level.setBlockAndUpdate(pos, state.setValue(ITEMS_INSIDE, 0));
+                    level.playLocalSound(pos, SoundEvents.ITEM_PICKUP, SoundSource.BLOCKS, 1f, 1f, false);
                 }
             }
         }
@@ -140,8 +145,9 @@ public class StoveBlock extends BaseEntityBlock {
 
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-        builder.add(HAS_POT);
         builder.add(FACING);
+        builder.add(HAS_POT);
+        builder.add(ITEMS_INSIDE);
     }
 
 }

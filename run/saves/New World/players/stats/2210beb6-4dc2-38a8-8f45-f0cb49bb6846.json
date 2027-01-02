@@ -1,1 +1,22 @@
-{"stats":{"minecraft:killed":{"minecraft:pig":11},"minecraft:custom":{"minecraft:jump":5,"minecraft:time_since_rest":13436,"minecraft:damage_dealt":624,"minecraft:leave_game":3,"minecraft:play_time":13436,"minecraft:time_since_death":13436,"minecraft:walk_one_cm":4439,"minecraft:total_world_time":14054,"minecraft:mob_kills":11},"minecraft:picked_up":{"minecraft:porkchop":22}},"DataVersion":3465}
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 14516,
+      "minecraft:walk_one_cm": 4439,
+      "minecraft:total_world_time": 15134,
+      "minecraft:leave_game": 4,
+      "minecraft:mob_kills": 11,
+      "minecraft:play_time": 14516,
+      "minecraft:damage_dealt": 624,
+      "minecraft:jump": 5,
+      "minecraft:time_since_death": 14516
+    },
+    "minecraft:killed": {
+      "minecraft:pig": 11
+    },
+    "minecraft:picked_up": {
+      "minecraft:porkchop": 22
+    }
+  },
+  "DataVersion": 5141
+}

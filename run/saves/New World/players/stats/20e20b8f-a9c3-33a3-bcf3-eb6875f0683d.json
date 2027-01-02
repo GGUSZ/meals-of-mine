@@ -1,1 +1,29 @@
-{"stats":{"minecraft:used":{"minecraft:sandstone":1},"minecraft:custom":{"minecraft:jump":12,"minecraft:time_since_rest":949,"minecraft:leave_game":1,"minecraft:sprint_one_cm":2048,"minecraft:play_time":949,"minecraft:time_since_death":949,"minecraft:walk_one_cm":1400,"minecraft:total_world_time":978,"minecraft:fly_one_cm":2802}},"DataVersion":3465}
+{
+  "stats": {
+    "minecraft:dropped": {
+      "minecraft:wheat": 2
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 2048,
+      "minecraft:time_since_rest": 1912,
+      "minecraft:walk_one_cm": 3203,
+      "minecraft:total_world_time": 1941,
+      "minecraft:leave_game": 2,
+      "minecraft:fly_one_cm": 2802,
+      "minecraft:play_time": 1912,
+      "minecraft:jump": 12,
+      "minecraft:time_since_death": 1912,
+      "minecraft:drop": 2
+    },
+    "minecraft:picked_up": {
+      "minecraft:cooked_beef": 3,
+      "minecraft:wheat": 11,
+      "minecraft:pumpkin": 5,
+      "minecraft:beetroot": 4
+    },
+    "minecraft:used": {
+      "minecraft:sandstone": 1
+    }
+  },
+  "DataVersion": 5141
+}

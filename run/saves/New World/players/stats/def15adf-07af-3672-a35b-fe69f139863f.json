@@ -1,1 +1,19 @@
-{"stats":{"minecraft:mined":{"minecraft:sandstone":28},"minecraft:custom":{"minecraft:time_since_rest":972,"minecraft:leave_game":1,"minecraft:play_time":972,"minecraft:time_since_death":972,"minecraft:walk_one_cm":4206,"minecraft:total_world_time":1153},"minecraft:picked_up":{"minecraft:sandstone":28}},"DataVersion":3465}
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1468,
+      "minecraft:walk_one_cm": 4513,
+      "minecraft:total_world_time": 1649,
+      "minecraft:leave_game": 2,
+      "minecraft:play_time": 1468,
+      "minecraft:time_since_death": 1468
+    },
+    "minecraft:mined": {
+      "minecraft:sandstone": 28
+    },
+    "minecraft:picked_up": {
+      "minecraft:sandstone": 28
+    }
+  },
+  "DataVersion": 5141
+}

@@ -1,1 +1,15 @@
-{"stats":{"minecraft:custom":{"minecraft:jump":1,"minecraft:time_since_rest":217,"minecraft:damage_dealt":75,"minecraft:leave_game":1,"minecraft:play_time":217,"minecraft:time_since_death":217,"minecraft:walk_one_cm":122,"minecraft:total_world_time":236},"minecraft:used":{"biga_arsenal:hammer_dot_ash":1}},"DataVersion":3465}
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 506,
+      "minecraft:walk_one_cm": 122,
+      "minecraft:total_world_time": 525,
+      "minecraft:leave_game": 2,
+      "minecraft:play_time": 506,
+      "minecraft:damage_dealt": 75,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 506
+    }
+  },
+  "DataVersion": 5141
+}
