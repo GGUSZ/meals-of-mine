@@ -1,7 +1,7 @@
 package io.github.ggusz.mealsofmine.block;
 
 import io.github.ggusz.mealsofmine.MealsOfMine;
-import net.fabricmc.fabric.impl.datagen.client.SoundTypeBuilderImpl;
+import io.github.ggusz.mealsofmine.block.custom.StoveBlock;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -17,6 +17,14 @@ import java.util.function.Function;
 
 public class ModBlocks {
 
+    public static final Block STOVE = RegisterBlock("stove",
+            properties -> new StoveBlock(
+                    properties.strength(0.6F)
+                            .requiresCorrectToolForDrops()
+                            .sound(BlockSoundSets.STONE)
+                            .noOcclusion()
+            )
+    );
 
     public static final Block ROCKSALT_BLOCK = RegisterBlock("rocksalt_block",
             properties -> new Block(
@@ -49,6 +57,9 @@ public class ModBlocks {
             )
     );
 
+    public static ResourceKey<Block> getRK(Block block){
+        return BuiltInRegistries.BLOCK.getResourceKey(block).get();
+    }
 
 
     private static Block RegisterBlock(String name, Function<BlockBehaviour.Properties, Block> function) {

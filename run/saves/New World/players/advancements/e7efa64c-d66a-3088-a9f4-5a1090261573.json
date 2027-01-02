@@ -11,9 +11,9 @@
     },
     "done": false
   },
-  "minecraft:recipes/building_blocks/spruce_planks": {
+  "minecraft:recipes/building_blocks/spruce_wood": {
     "criteria": {
-      "has_logs": "2025-06-17 23:34:40 +0200"
+      "has_log": "2025-06-17 23:34:40 +0200"
     },
     "done": true
   },
@@ -23,11 +23,29 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/spruce_wood": {
+  "minecraft:recipes/building_blocks/spruce_planks": {
     "criteria": {
-      "has_log": "2025-06-17 23:34:40 +0200"
+      "has_logs": "2025-06-17 23:34:40 +0200"
     },
     "done": true
   },
-  "DataVersion": 3465
+  "minecraft:recipes/building_blocks/smooth_stone_slab": {
+    "criteria": {
+      "has_smooth_stone": "2027-01-02 12:18:58 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_stone_slab_from_smooth_stone_stonecutting": {
+    "criteria": {
+      "has_smooth_stone": "2027-01-02 12:18:58 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/blast_furnace": {
+    "criteria": {
+      "has_smooth_stone": "2027-01-02 12:18:58 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 5141
 }

@@ -11,23 +11,71 @@
     },
     "done": false
   },
-  "gus_lib:recipes/misc/template_item": {
+  "minecraft:recipes/building_blocks/spruce_slab": {
     "criteria": {
-      "has_template_block": "2026-08-19 15:01:39 +0200"
+      "has_planks": "2027-01-02 10:11:26 +0100"
     },
     "done": true
   },
-  "gus_lib:recipes/misc/diamond": {
+  "minecraft:recipes/building_blocks/spruce_stairs": {
     "criteria": {
-      "has_template_item": "2026-08-19 15:01:39 +0200"
+      "has_planks": "2027-01-02 10:11:26 +0100"
     },
     "done": true
   },
-  "gus_lib:recipes/decorations/template_block": {
+  "minecraft:recipes/decorations/barrel": {
     "criteria": {
-      "has_template_item": "2026-08-19 15:01:39 +0200"
+      "has_planks": "2027-01-02 10:11:26 +0100"
     },
     "done": true
   },
-  "DataVersion": 3465
+  "minecraft:recipes/decorations/spruce_fence": {
+    "criteria": {
+      "has_planks": "2027-01-02 10:11:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/spruce_sign": {
+    "criteria": {
+      "has_planks": "2027-01-02 10:11:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/stick": {
+    "criteria": {
+      "has_planks": "2027-01-02 10:11:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_button": {
+    "criteria": {
+      "has_planks": "2027-01-02 10:11:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_door": {
+    "criteria": {
+      "has_planks": "2027-01-02 10:11:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_fence_gate": {
+    "criteria": {
+      "has_planks": "2027-01-02 10:11:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_pressure_plate": {
+    "criteria": {
+      "has_planks": "2027-01-02 10:11:26 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_trapdoor": {
+    "criteria": {
+      "has_planks": "2027-01-02 10:11:26 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 5141
 }

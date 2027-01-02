@@ -17,15 +17,15 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
     protected void addTags(HolderLookup.Provider registries) {
 
         // PICKAXE MINEABLE
-        builder(BlockTags.MINEABLE_WITH_PICKAXE)
-                .add(ModBlocks.CHISELED_ROCKSALT.properties().blockId())
-                .add(ModBlocks.ROCKSALT_ORE.properties().blockId())
-                .add(ModBlocks.ROCKSALT_BRICKS.properties().blockId())
+        tag(BlockTags.MINEABLE_WITH_PICKAXE)
+                .add(ModBlocks.getRK(ModBlocks.CHISELED_ROCKSALT))
+                .add(ModBlocks.getRK(ModBlocks.ROCKSALT_ORE))
+                .add(ModBlocks.getRK(ModBlocks.ROCKSALT_BRICKS))
         ;
 
         // SHOVEL MINEABLE
-        builder(BlockTags.MINEABLE_WITH_SHOVEL)
-                .add(ModBlocks.ROCKSALT_BLOCK.properties().blockId())
+        tag(BlockTags.MINEABLE_WITH_SHOVEL)
+                .add(ModBlocks.getRK(ModBlocks.ROCKSALT_BLOCK))
         ;
     }
 }

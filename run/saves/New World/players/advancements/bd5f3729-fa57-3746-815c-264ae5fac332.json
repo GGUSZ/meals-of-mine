@@ -1,49 +1,7 @@
 {
-  "minecraft:recipes/building_blocks/spruce_planks": {
-    "criteria": {
-      "has_logs": "2025-11-12 21:46:24 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/oak_slab": {
-    "criteria": {
-      "has_planks": "2025-11-12 21:46:24 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/oak_sign": {
-    "criteria": {
-      "has_planks": "2025-11-12 21:46:24 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/oak_trapdoor": {
-    "criteria": {
-      "has_planks": "2025-11-12 21:46:24 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/oak_fence_gate": {
-    "criteria": {
-      "has_planks": "2025-11-12 21:46:24 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/charcoal": {
+  "minecraft:recipes/building_blocks/spruce_wood": {
     "criteria": {
       "has_log": "2025-11-12 21:46:24 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/oak_pressure_plate": {
-    "criteria": {
-      "has_planks": "2025-11-12 21:46:24 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/oak_door": {
-    "criteria": {
-      "has_planks": "2025-11-12 21:46:24 +0100"
     },
     "done": true
   },
@@ -53,13 +11,7 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/stick": {
-    "criteria": {
-      "has_planks": "2025-11-12 21:46:24 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/oak_stairs": {
+  "minecraft:recipes/decorations/oak_sign": {
     "criteria": {
       "has_planks": "2025-11-12 21:46:24 +0100"
     },
@@ -71,19 +23,61 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/spruce_wood": {
+  "minecraft:recipes/redstone/oak_door": {
+    "criteria": {
+      "has_planks": "2025-11-12 21:46:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_trapdoor": {
+    "criteria": {
+      "has_planks": "2025-11-12 21:46:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_planks": {
+    "criteria": {
+      "has_logs": "2025-11-12 21:46:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/stick": {
+    "criteria": {
+      "has_planks": "2025-11-12 21:46:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/charcoal": {
     "criteria": {
       "has_log": "2025-11-12 21:46:24 +0100"
     },
     "done": true
   },
-  "minecraft:adventure/adventuring_time": {
+  "minecraft:recipes/building_blocks/oak_slab": {
     "criteria": {
-      "minecraft:desert": "2025-11-12 21:46:26 +0100"
+      "has_planks": "2025-11-12 21:46:24 +0100"
     },
-    "done": false
+    "done": true
   },
   "minecraft:recipes/decorations/barrel": {
+    "criteria": {
+      "has_planks": "2025-11-12 21:46:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_fence_gate": {
+    "criteria": {
+      "has_planks": "2025-11-12 21:46:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_pressure_plate": {
+    "criteria": {
+      "has_planks": "2025-11-12 21:46:24 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/oak_stairs": {
     "criteria": {
       "has_planks": "2025-11-12 21:46:24 +0100"
     },
@@ -95,5 +89,11 @@
     },
     "done": true
   },
-  "DataVersion": 3465
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2025-11-12 21:46:26 +0100"
+    },
+    "done": false
+  },
+  "DataVersion": 5141
 }

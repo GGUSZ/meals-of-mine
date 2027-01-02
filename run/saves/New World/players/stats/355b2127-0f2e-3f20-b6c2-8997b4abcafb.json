@@ -1,1 +1,19 @@
-{"stats":{"minecraft:used":{"minecraft:sandstone":4},"minecraft:dropped":{"biga_arsenal:hammer_dot_ash":3},"minecraft:custom":{"minecraft:jump":7,"minecraft:time_since_rest":766,"minecraft:leave_game":1,"minecraft:play_time":766,"minecraft:time_since_death":766,"minecraft:walk_one_cm":1807,"minecraft:total_world_time":813,"minecraft:drop":3},"minecraft:picked_up":{"biga_arsenal:hammer_dot_ash":3}},"DataVersion":3465}
+{
+  "stats": {
+    "minecraft:used": {
+      "meals_of_mine:stove": 3,
+      "minecraft:sandstone": 4
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 856,
+      "minecraft:walk_one_cm": 2571,
+      "minecraft:total_world_time": 910,
+      "minecraft:leave_game": 2,
+      "minecraft:play_time": 856,
+      "minecraft:jump": 7,
+      "minecraft:time_since_death": 856,
+      "minecraft:drop": 3
+    }
+  },
+  "DataVersion": 5141
+}

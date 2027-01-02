@@ -1,1 +1,22 @@
-{"stats":{"minecraft:used":{"minecraft:smithing_table":1},"minecraft:custom":{"minecraft:jump":124,"minecraft:time_since_rest":9591,"minecraft:interact_with_smithing_table":1,"minecraft:sprint_one_cm":26626,"minecraft:play_time":9591,"minecraft:time_since_death":9591,"minecraft:walk_one_cm":4205,"minecraft:total_world_time":9615,"minecraft:drop":1,"minecraft:fly_one_cm":39107}},"DataVersion":3465}
+{
+  "stats": {
+    "minecraft:used": {
+      "meals_of_mine:stove": 1,
+      "minecraft:smithing_table": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 26626,
+      "minecraft:interact_with_smithing_table": 1,
+      "minecraft:time_since_rest": 11003,
+      "minecraft:walk_one_cm": 5866,
+      "minecraft:total_world_time": 11027,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 39107,
+      "minecraft:play_time": 11003,
+      "minecraft:jump": 125,
+      "minecraft:time_since_death": 11003,
+      "minecraft:drop": 1
+    }
+  },
+  "DataVersion": 5141
+}

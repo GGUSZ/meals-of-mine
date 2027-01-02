@@ -23,6 +23,7 @@ public class ModCreativeModeTabs {
                             .backgroundTexture(Identifier.fromNamespaceAndPath(MealsOfMine.ID, "textures/gui/container/creative_inventory/meals_of_mine.png"))
                             .displayItems(
                                     (parameters, output) -> {
+                                        output.accept(ModItems.POT);
                                         output.accept(ModItems.EMPTY_SHAKER);
                                         output.accept(ModItems.WRAPPER);
 
@@ -43,6 +44,8 @@ public class ModCreativeModeTabs {
                                         output.accept(ModItems.DIRTY_BROTH);
                                         output.accept(ModItems.SPAGHETTI_AND_EYEBALLS);
 
+
+                                        output.accept(ModBlocks.STOVE);
 
                                         output.accept(ModBlocks.ROCKSALT_BLOCK);
                                         output.accept(ModBlocks.ROCKSALT_BRICKS);

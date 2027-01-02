@@ -17,17 +17,11 @@
     },
     "done": true
   },
-  "gus_lib:recipes/misc/diamond": {
+  "minecraft:recipes/brewing/cauldron": {
     "criteria": {
-      "has_template_item": "2026-03-28 18:24:52 +0100"
+      "has_water_bucket": "2027-01-02 09:17:23 +0100"
     },
     "done": true
   },
-  "gus_lib:recipes/decorations/template_block": {
-    "criteria": {
-      "has_template_item": "2026-03-28 18:24:52 +0100"
-    },
-    "done": true
-  },
-  "DataVersion": 3465
+  "DataVersion": 5141
 }

@@ -1,29 +1,17 @@
 {
-  "minecraft:recipes/building_blocks/spruce_planks": {
-    "criteria": {
-      "has_logs": "2025-11-12 21:50:15 +0100"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/oak_slab": {
     "criteria": {
       "has_planks": "2025-11-12 21:50:15 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/decorations/oak_sign": {
+  "minecraft:recipes/building_blocks/spruce_planks": {
     "criteria": {
-      "has_planks": "2025-11-12 21:50:15 +0100"
+      "has_logs": "2025-11-12 21:50:15 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/redstone/oak_trapdoor": {
-    "criteria": {
-      "has_planks": "2025-11-12 21:50:15 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/oak_fence_gate": {
+  "minecraft:recipes/misc/stick": {
     "criteria": {
       "has_planks": "2025-11-12 21:50:15 +0100"
     },
@@ -35,25 +23,7 @@
     },
     "done": true
   },
-  "minecraft:recipes/redstone/oak_pressure_plate": {
-    "criteria": {
-      "has_planks": "2025-11-12 21:50:15 +0100"
-    },
-    "done": true
-  },
   "minecraft:recipes/redstone/oak_door": {
-    "criteria": {
-      "has_planks": "2025-11-12 21:50:15 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/crafting_table": {
-    "criteria": {
-      "unlock_right_away": "2025-11-12 21:50:15 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/stick": {
     "criteria": {
       "has_planks": "2025-11-12 21:50:15 +0100"
     },
@@ -65,7 +35,25 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/barrel": {
+    "criteria": {
+      "has_planks": "2025-11-12 21:50:15 +0100"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/oak_fence": {
+    "criteria": {
+      "has_planks": "2025-11-12 21:50:15 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_trapdoor": {
+    "criteria": {
+      "has_planks": "2025-11-12 21:50:15 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/oak_sign": {
     "criteria": {
       "has_planks": "2025-11-12 21:50:15 +0100"
     },
@@ -77,13 +65,25 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/barrel": {
+  "minecraft:recipes/redstone/oak_pressure_plate": {
     "criteria": {
       "has_planks": "2025-11-12 21:50:15 +0100"
     },
     "done": true
   },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2025-11-12 21:50:15 +0100"
+    },
+    "done": true
+  },
   "minecraft:recipes/redstone/oak_button": {
+    "criteria": {
+      "has_planks": "2025-11-12 21:50:15 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_fence_gate": {
     "criteria": {
       "has_planks": "2025-11-12 21:50:15 +0100"
     },
@@ -95,5 +95,5 @@
     },
     "done": false
   },
-  "DataVersion": 3465
+  "DataVersion": 5141
 }

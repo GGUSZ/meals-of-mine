@@ -1,1 +1,37 @@
-{"stats":{"minecraft:picked_up":{"minecraft:cobbled_deepslate":16},"minecraft:mined":{"minecraft:deepslate":14},"minecraft:used":{"minecraft:purple_stained_glass":6,"minecraft:torch":4,"minecraft:sheep_spawn_egg":1,"minecraft:anvil":1,"minecraft:purple_bed":1,"gus_crystals:cosmic_pickaxe":14},"minecraft:custom":{"minecraft:jump":174,"minecraft:time_since_rest":38005,"minecraft:crouch_one_cm":1295,"minecraft:leave_game":2,"minecraft:play_time":38005,"minecraft:sprint_one_cm":22395,"minecraft:damage_taken":20,"minecraft:time_since_death":38005,"minecraft:walk_one_cm":124005,"minecraft:sneak_time":688,"minecraft:total_world_time":42216,"minecraft:interact_with_anvil":1,"minecraft:interact_with_crafting_table":9,"minecraft:fly_one_cm":35331,"minecraft:fall_one_cm":671,"minecraft:drop":2}},"DataVersion":3465}
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:cobbled_deepslate": 16
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 9,
+      "minecraft:time_since_rest": 38235,
+      "minecraft:walk_one_cm": 125339,
+      "minecraft:leave_game": 3,
+      "minecraft:damage_taken": 20,
+      "minecraft:play_time": 38235,
+      "minecraft:jump": 174,
+      "minecraft:time_since_death": 38235,
+      "minecraft:drop": 2,
+      "minecraft:sprint_one_cm": 22395,
+      "minecraft:fall_one_cm": 671,
+      "minecraft:total_world_time": 42454,
+      "minecraft:interact_with_anvil": 1,
+      "minecraft:fly_one_cm": 35331,
+      "minecraft:crouch_one_cm": 1295,
+      "minecraft:sneak_time": 688
+    },
+    "minecraft:used": {
+      "minecraft:purple_bed": 1,
+      "meals_of_mine:stove": 3,
+      "minecraft:purple_stained_glass": 6,
+      "minecraft:sheep_spawn_egg": 1,
+      "minecraft:anvil": 1,
+      "minecraft:torch": 4
+    },
+    "minecraft:mined": {
+      "minecraft:deepslate": 14
+    }
+  },
+  "DataVersion": 5141
+}

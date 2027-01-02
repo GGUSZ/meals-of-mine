@@ -16,6 +16,8 @@ import java.util.function.Function;
 
 public class ModItems {
     // MATERIALS
+    public static final Item POT = registerItem("pot", Item::new);
+
     public static final Item EMPTY_SHAKER = registerItem("empty_shaker", Item::new);
     public static final Item WRAPPER = registerItem("wrapper", Item::new);
     public static final Item ROCKSALT = registerItem("rocksalt", Item::new);
@@ -51,6 +53,10 @@ public class ModItems {
     public static final Item SPAGHETTI_AND_EYEBALLS = registerItem("spaghetti_and_eyeballs",
             properties -> new Item(properties.food(ModFoods.SOUP, ModFoods.SOUP_CONSUMABLE).usingConvertsTo(Items.BOWL)));
 
+
+    public static ResourceKey<Item> getRK(Item item){
+        return BuiltInRegistries.ITEM.getResourceKey(item).get();
+    }
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function){
         return Registry.register(BuiltInRegistries.ITEM, Identifier.fromNamespaceAndPath(MealsOfMine.ID, name),

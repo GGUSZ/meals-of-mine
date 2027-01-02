@@ -1,0 +1,13 @@
+{
+  "variants":{
+    "facing=north,has_pot=false" : { "model": "meals_of_mine:block/stove", "uvlock": false },
+    "facing=east,has_pot=false":  { "model": "meals_of_mine:block/stove", "y":  90, "uvlock": false },
+    "facing=south,has_pot=false": { "model": "meals_of_mine:block/stove", "y": 180, "uvlock": false },
+    "facing=west,has_pot=false":  { "model": "meals_of_mine:block/stove", "y": 270, "uvlock": false },
+
+    "has_pot=true,facing=north": { "model": "meals_of_mine:block/stove_pot", "uvlock": false },
+    "has_pot=true,facing=east":  { "model": "meals_of_mine:block/stove_pot", "y":  90, "uvlock": false },
+    "has_pot=true,facing=south": { "model": "meals_of_mine:block/stove_pot", "y": 180, "uvlock": false },
+    "has_pot=true,facing=west":  { "model": "meals_of_mine:block/stove_pot", "y": 270, "uvlock": false }
+  }
+}

@@ -1,1 +1,19 @@
-{"stats":{"minecraft:used":{"minecraft:cooked_beef":2},"minecraft:custom":{"minecraft:jump":9,"minecraft:time_since_rest":616,"minecraft:sprint_one_cm":473,"minecraft:play_time":616,"minecraft:time_since_death":616,"minecraft:walk_one_cm":3225,"minecraft:total_world_time":1867,"minecraft:fly_one_cm":767}},"DataVersion":3465}
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 1202,
+      "minecraft:time_since_rest": 3562,
+      "minecraft:walk_one_cm": 3425,
+      "minecraft:total_world_time": 4876,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 981,
+      "minecraft:play_time": 3562,
+      "minecraft:jump": 10,
+      "minecraft:time_since_death": 3562
+    },
+    "minecraft:used": {
+      "minecraft:cooked_beef": 2
+    }
+  },
+  "DataVersion": 5141
+}

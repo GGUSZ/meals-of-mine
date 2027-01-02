@@ -1,1 +1,21 @@
-{"stats":{"minecraft:custom":{"minecraft:jump":52,"minecraft:time_since_rest":5661,"minecraft:damage_dealt":503,"minecraft:leave_game":1,"minecraft:sprint_one_cm":9055,"minecraft:play_time":5661,"minecraft:time_since_death":5661,"minecraft:walk_one_cm":5572,"minecraft:total_world_time":5678,"minecraft:fly_one_cm":14276},"minecraft:used":{"minecraft:spruce_planks":2,"gus_lib:gold_carrot_sword":11}},"DataVersion":3465}
+{
+  "stats": {
+    "minecraft:used": {
+      "meals_of_mine:stove": 5,
+      "minecraft:spruce_planks": 2
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 9348,
+      "minecraft:time_since_rest": 6708,
+      "minecraft:walk_one_cm": 6937,
+      "minecraft:total_world_time": 6744,
+      "minecraft:leave_game": 2,
+      "minecraft:fly_one_cm": 14276,
+      "minecraft:play_time": 6708,
+      "minecraft:damage_dealt": 503,
+      "minecraft:jump": 52,
+      "minecraft:time_since_death": 6708
+    }
+  },
+  "DataVersion": 5141
+}
