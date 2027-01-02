@@ -11,5 +11,11 @@
     },
     "done": false
   },
-  "DataVersion": 3465
+  "minecraft:husbandry/root": {
+    "criteria": {
+      "consumed_item": "2027-01-02 08:00:53 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 5141
 }

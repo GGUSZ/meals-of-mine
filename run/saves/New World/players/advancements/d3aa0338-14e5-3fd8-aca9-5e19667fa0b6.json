@@ -11,13 +11,25 @@
     },
     "done": false
   },
-  "minecraft:recipes/building_blocks/spruce_planks": {
+  "minecraft:recipes/redstone/oak_trapdoor": {
     "criteria": {
-      "has_logs": "2025-11-12 22:04:29 +0100"
+      "has_planks": "2025-11-12 22:04:29 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/oak_slab": {
+  "minecraft:recipes/misc/stick": {
+    "criteria": {
+      "has_planks": "2025-11-12 22:04:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/charcoal": {
+    "criteria": {
+      "has_log": "2025-11-12 22:04:29 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/barrel": {
     "criteria": {
       "has_planks": "2025-11-12 22:04:29 +0100"
     },
@@ -29,9 +41,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/redstone/oak_trapdoor": {
+  "minecraft:recipes/building_blocks/spruce_wood": {
     "criteria": {
-      "has_planks": "2025-11-12 22:04:29 +0100"
+      "has_log": "2025-11-12 22:04:29 +0100"
     },
     "done": true
   },
@@ -41,9 +53,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/charcoal": {
+  "minecraft:recipes/redstone/oak_button": {
     "criteria": {
-      "has_log": "2025-11-12 22:04:29 +0100"
+      "has_planks": "2025-11-12 22:04:29 +0100"
     },
     "done": true
   },
@@ -59,13 +71,13 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/stick": {
+  "minecraft:recipes/building_blocks/oak_stairs": {
     "criteria": {
       "has_planks": "2025-11-12 22:04:29 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/oak_stairs": {
+  "minecraft:recipes/building_blocks/oak_slab": {
     "criteria": {
       "has_planks": "2025-11-12 22:04:29 +0100"
     },
@@ -77,23 +89,17 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/spruce_wood": {
+  "minecraft:recipes/building_blocks/spruce_planks": {
     "criteria": {
-      "has_log": "2025-11-12 22:04:29 +0100"
+      "has_logs": "2025-11-12 22:04:29 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/decorations/barrel": {
+  "minecraft:recipes/decorations/chest": {
     "criteria": {
-      "has_planks": "2025-11-12 22:04:29 +0100"
+      "has_lots_of_items": "2027-01-02 07:25:45 +0100"
     },
     "done": true
   },
-  "minecraft:recipes/redstone/oak_button": {
-    "criteria": {
-      "has_planks": "2025-11-12 22:04:29 +0100"
-    },
-    "done": true
-  },
-  "DataVersion": 3465
+  "DataVersion": 5141
 }

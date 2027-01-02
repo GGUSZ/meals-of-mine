@@ -1,8 +1,23 @@
 {
+  "item.meals_of_mine.empty_shaker": "Empty Shaker",
+  "item.meals_of_mine.wrapper": "Wrapper",
+
   "item.meals_of_mine.rocksalt": "Rocksalt",
   "item.meals_of_mine.salt": "Salt",
   "item.meals_of_mine.pepper": "Pepper",
   "item.meals_of_mine.nether_spice": "Nether Spice",
+
+  "item.meals_of_mine.chocolate_bar": "Chocolate Bar",
+  "item.meals_of_mine.piglin_bar": "Piglin Bar",
+  "item.meals_of_mine.cracker": "Cracker",
+  "item.meals_of_mine.bag_of_chips": "Bag of Chips",
+
+
+  "item.meals_of_mine.borschtsch": "Borschtsch",
+  "item.meals_of_mine.chocolate_ice": "Chocolate \"Ice\"",
+  "item.meals_of_mine.creamy_pumpkin_soup": "Creamy Pumpkin Soup",
+  "item.meals_of_mine.dirty_broth": "Dirty Broth",
+  "item.meals_of_mine.spaghetti_and_eyeballs": "Spaghetti & Eyeballs",
 
 
   "block.meals_of_mine.rocksalt_block": "Block of Rocksalt",
@@ -18,5 +33,5 @@
 
 
 
-  "creativemodetab.meals_of_mine.meals_of_mine_items": "Meals Of Mine"
+  "creativemodetab.meals_of_mine.meals_of_mine_items": "Meals of Mine"
 }

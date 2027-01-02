@@ -1,1 +1,23 @@
-{"stats":{"minecraft:custom":{"minecraft:jump":200,"minecraft:time_since_rest":6954,"minecraft:damage_dealt":124,"minecraft:sprint_one_cm":55508,"minecraft:leave_game":2,"minecraft:play_time":6954,"minecraft:damage_taken":85,"minecraft:time_since_death":6954,"minecraft:walk_one_cm":7057,"minecraft:total_world_time":7141,"minecraft:fall_one_cm":10153,"minecraft:fly_one_cm":54507},"minecraft:used":{"minecraft:cooked_beef":1,"biga_arsenal:hammer_dot_ash":3,"minecraft:spruce_log":3}},"DataVersion":3465}
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:spruce_log": 3,
+      "minecraft:cooked_beef": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 65530,
+      "minecraft:time_since_rest": 28387,
+      "minecraft:fall_one_cm": 10153,
+      "minecraft:walk_one_cm": 8473,
+      "minecraft:total_world_time": 28584,
+      "minecraft:leave_game": 3,
+      "minecraft:fly_one_cm": 69604,
+      "minecraft:damage_taken": 85,
+      "minecraft:play_time": 28387,
+      "minecraft:damage_dealt": 124,
+      "minecraft:jump": 251,
+      "minecraft:time_since_death": 28387
+    }
+  },
+  "DataVersion": 5141
+}

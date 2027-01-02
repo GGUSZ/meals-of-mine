@@ -1,1 +1,19 @@
-{"stats":{"minecraft:custom":{"minecraft:time_since_rest":191,"minecraft:play_time":191,"minecraft:time_since_death":191,"minecraft:total_world_time":196}},"DataVersion":3465}
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 1893,
+      "minecraft:time_since_rest": 864,
+      "minecraft:walk_one_cm": 465,
+      "minecraft:total_world_time": 877,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 3491,
+      "minecraft:play_time": 864,
+      "minecraft:jump": 13,
+      "minecraft:time_since_death": 864
+    },
+    "minecraft:used": {
+      "meals_of_mine:chocolate_bar": 1
+    }
+  },
+  "DataVersion": 5141
+}

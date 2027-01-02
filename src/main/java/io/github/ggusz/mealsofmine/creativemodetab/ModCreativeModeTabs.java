@@ -20,12 +20,29 @@ public class ModCreativeModeTabs {
                     FabricCreativeModeTab.builder()
                             .icon(() -> new ItemStack(ModItems.SALT))
                             .title(Component.translatable("creativemodetab.meals_of_mine.meals_of_mine_items"))
+                            .backgroundTexture(Identifier.fromNamespaceAndPath(MealsOfMine.ID, "textures/gui/container/creative_inventory/meals_of_mine.png"))
                             .displayItems(
                                     (parameters, output) -> {
+                                        output.accept(ModItems.EMPTY_SHAKER);
+                                        output.accept(ModItems.WRAPPER);
+
                                         output.accept(ModItems.ROCKSALT);
                                         output.accept(ModItems.SALT);
                                         output.accept(ModItems.PEPPER);
                                         output.accept(ModItems.NETHER_SPICE);
+
+                                        output.accept(ModItems.CHOCOLATE_BAR);
+                                        output.accept(ModItems.PIGLIN_BAR);
+                                        output.accept(ModItems.CRACKER);
+                                        output.accept(ModItems.BAG_OF_CHIPS);
+
+
+                                        output.accept(ModItems.BORSCHTSCH);
+                                        output.accept(ModItems.CHOCOLATE_ICE);
+                                        output.accept(ModItems.CREAMY_PUMPKIN_SOUP);
+                                        output.accept(ModItems.DIRTY_BROTH);
+                                        output.accept(ModItems.SPAGHETTI_AND_EYEBALLS);
+
 
                                         output.accept(ModBlocks.ROCKSALT_BLOCK);
                                         output.accept(ModBlocks.ROCKSALT_BRICKS);

@@ -20,8 +20,7 @@ public class ModBlocks {
 
     public static final Block ROCKSALT_BLOCK = RegisterBlock("rocksalt_block",
             properties -> new Block(
-                    properties.strength(1.0F)
-                            .requiresCorrectToolForDrops()
+                    properties.strength(0.2F)
                             .sound(BlockSoundSets.SAND)
             )
     );

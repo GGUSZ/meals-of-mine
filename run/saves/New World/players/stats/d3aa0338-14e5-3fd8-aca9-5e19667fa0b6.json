@@ -1,1 +1,37 @@
-{"stats":{"minecraft:custom":{"minecraft:time_since_rest":5646,"minecraft:play_time":5646,"minecraft:time_since_death":5646,"minecraft:walk_one_cm":4956,"minecraft:total_world_time":6452}},"DataVersion":3465}
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 1286,
+      "minecraft:time_since_rest": 8138,
+      "minecraft:walk_one_cm": 16448,
+      "minecraft:leave_game": 1,
+      "minecraft:total_world_time": 8991,
+      "minecraft:fly_one_cm": 270,
+      "minecraft:play_time": 8138,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 8138
+    },
+    "minecraft:mined": {
+      "meals_of_mine:rocksalt_ore": 19,
+      "meals_of_mine:rocksalt_block": 12,
+      "meals_of_mine:chiseled_rocksalt": 7,
+      "meals_of_mine:rocksalt_bricks": 3
+    },
+    "minecraft:used": {
+      "meals_of_mine:rocksalt_ore": 19,
+      "minecraft:wooden_pickaxe": 13,
+      "meals_of_mine:chiseled_rocksalt": 8,
+      "minecraft:netherite_pickaxe": 28,
+      "meals_of_mine:rocksalt_block": 13,
+      "meals_of_mine:rocksalt_bricks": 3,
+      "minecraft:wooden_shovel": 1
+    },
+    "minecraft:picked_up": {
+      "meals_of_mine:chiseled_rocksalt": 7,
+      "meals_of_mine:rocksalt_block": 12,
+      "meals_of_mine:rocksalt": 74,
+      "meals_of_mine:rocksalt_bricks": 3
+    }
+  },
+  "DataVersion": 5141
+}
